@@ -271,7 +271,28 @@ tbody td:nth-child(3) {
     margin-top: 12px;
 }
 
-.pic {
+/* ================= ROVER MEDIA ================= */
+.media-grid {
     display: grid;
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.media-box {
+    background: #0b1627;
+    border: 1px solid #2a4262;
+    border-radius: 8px;
+    height: 300px;
+    overflow: hidden;
+}
+
+.media-box img, .media-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 800px) {
+    .media-grid { grid-template-columns: 1fr; }
 }
